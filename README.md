@@ -19,5 +19,5 @@ I secure networks and defend systems — deploying and tuning SIEM, investigatin
 - [🌐 Network Security & Secure Data Transmission](https://github.com/Jacqueline-PH/network-security-data-transmission)
 
 ### 📫 Connect
-- LinkedIn: [https://www.linkedin.com/in/jacqueline-paul]
+- LinkedIn: [https://www.linkedin.com/in/jacqueline-paul-137518455]
 - Email: [iamjackie504@gmail.com]
