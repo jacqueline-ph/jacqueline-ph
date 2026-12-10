@@ -1,4 +1,3 @@
-# repo-jacqueline-ph
 # Paul Jacqueline Hembafan 👋
 
 **Cybersecurity Analyst | Security Operations · Threat Detection · Incident Response**
