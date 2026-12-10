@@ -10,7 +10,7 @@ I secure networks and defend systems — deploying and tuning SIEM, investigatin
 - **Secure data:** encryption and secure transfer (OpenSSL, SSH/scp)
 - **Frameworks:** MITRE ATT&CK, NIST SP 800-61
 
-🎓 BSc Computer Science, University of Ilorin · Cisco Junior Cybersecurity Analyst (CCST track). Cybersecurity, TechCrush
+🎓 BSc Computer Science, University of Ilorin · TechCrush Cybersecurity Track · Cisco: Introduction to Cybersecurity · Cisco Junior Cybersecurity Analyst (CCST track)
 
 ### 📂 Featured Projects
 - 🛡️ SIEM Deployment & Detection Engineering (Wazuh)(https://github.com/Jacqueline-PH/wazuh-siem-detection)
