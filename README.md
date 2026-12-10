@@ -1,23 +1,23 @@
 # repo-jacqueline-ph
-# Paul Jacqueline Hembafan
+# Paul Jacqueline Hembafan 👋
 
 **Cybersecurity Analyst | Security Operations · Threat Detection · Incident Response**
 
-I secure networks and defend systems — deploying and tuning SIEM, investigating alerts, responding to incidents, and mapping threats to MITRE ATT&CK. My work spans security operations, network security and cloud, with a portfolio of hands-on projects below.
+I secure networks and defend systems — deploying and tuning SIEM, investigating alerts, responding to incidents, and mapping threats to MITRE ATT&CK. My work spans security operations and network security, with a portfolio of hands-on projects below.
 
-## What I do
-- Security operations: SIEM (Wazuh), log analysis, threat detection, incident response
-- Network defence: Nmap reconnaissance, Wireshark packet analysis, secure data transmission (OpenSSL, SSH/scp)
-- Cloud security: AWS (VPC, IAM, least-privilege), monitoring with CloudWatch
-- Frameworks: MITRE ATT&CK, NIST SP 800-61
+### 🔐 What I do
+- **Security operations:** SIEM (Wazuh), log analysis, threat detection, incident response
+- **Network defence:** Nmap reconnaissance, Wireshark packet analysis, network segmentation (VLANs, ACLs)
+- **Secure data:** encryption and secure transfer (OpenSSL, SSH/scp)
+- **Frameworks:** MITRE ATT&CK, NIST SP 800-61
 
-Education & certifications: MSc Trusted AI & Blockchain Technology · Google Cybersecurity Certificate · Cisco Junior Cybersecurity Analyst
+🎓 BSc Computer Science, University of Ilorin · Cisco Junior Cybersecurity Analyst (CCST track). Cybersecurity, TechCrush
 
-## Featured Projects
-- [SIEM Deployment & Detection Engineering (Wazuh)](#)
-- [Incident Response Playbooks](#)
-- [Network Security & Secure Data Transmission](#)
+### 📂 Featured Projects
+- [🛡️ SIEM Deployment & Detection Engineering (Wazuh)](https://github.com/Jacqueline-PH/wazuh-siem-detection)
+- [📘 Incident Response Playbooks](https://github.com/Jacqueline-PH/incident-response-playbooks)
+- [🌐 Network Security & Secure Data Transmission](https://github.com/Jacqueline-PH/network-security-data-transmission)
 
-## Connect
-- LinkedIn: [https://www.linkedin.com/in/jacqueline-paul-137518455?utm_source=share_via&utm_content=profile&utm_medium=member_ios]
+### 📫 Connect
+- LinkedIn: [https://www.linkedin.com/in/jacqueline-paul]
 - Email: [iamjackie504@gmail.com]
